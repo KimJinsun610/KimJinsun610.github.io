@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>김진선 | Game PM</title>
+  <meta name="description" content="개발을 이해하고 팀의 일정·운영·협업을 챙기는 게임 PM 김진선의 포트폴리오입니다.">
+  <link rel="stylesheet" href="../assets/css/portfolio.css">
+  <style>
+    /* PM 페이지 전용 */
+    .shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; margin-top: 14px; }
+    .shots figure { margin: 0; min-width: 0; }
+    .shots img { display: block; width: 100%; height: 340px; object-fit: cover; object-position: top center; background: #fff; border: 1.5px solid var(--border); border-radius: var(--r-sm); }
+    .shots figure:only-child img { height: 460px; }
+    .shots img[src*="meeting9"], .shots img[src*="worklog_2"] { object-fit: contain; }
+    .shots img[src*="followup_meeting"] { object-position: bottom center; }
+    .shots figcaption::after { content: ' · 눌러서 전체 보기'; }
+    .shots img[src*="map_"] { height: auto; background: #000; }
+    .shots figcaption { margin-top: 6px; text-align: center; font-size: 0.82rem; color: var(--text-3); }
+    .pm-table { width: 100%; border-collapse: collapse; background: var(--surface); font-size: 0.93rem; line-height: 1.6; }
+    .pm-table th, .pm-table td { padding: 12px 14px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--border); word-break: keep-all; }
+    .pm-table th { width: 24%; color: var(--text-1); font-weight: 700; }
+    .pm-table td { color: var(--text-2); }
+    .pm-case { margin-top: 28px; padding-top: 24px; border-top: 1px solid var(--border); }
+    .pm-case h3 { font-size: 1.08rem; margin-bottom: 10px; }
+    .pm-case ul { padding-left: 18px; display: flex; flex-direction: column; gap: 6px; color: var(--text-2); font-size: 0.95rem; line-height: 1.65; word-break: keep-all; }
+    .pm-case li::marker { color: var(--accent); }
+    .pm-flow { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 4px 0; }
+    .pm-step { background: var(--bg); border-radius: var(--r-sm); padding: 12px 14px; font-size: 0.9rem; line-height: 1.6; color: var(--text-2); word-break: keep-all; }
+    .pm-step b { display: block; color: var(--accent); font-size: 0.78rem; margin-bottom: 4px; }
+    .todo { background: #FEF3C7; color: #92400E; border-radius: 4px; padding: 0 4px; font-size: 0.85em; }
+    @media (max-width: 600px) {
+      .pm-flow { grid-template-columns: 1fr; }
+      .pm-table th, .pm-table td { display: block; width: 100%; }
+      .pm-table th { border-bottom: none; padding-bottom: 0; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="wrap">
+
+  <header class="site-header">
+    <p class="hero-tagline">즐거움을 끝까지 완성하는 사람</p>
+    <h1 class="hero-name">김진선</h1>
+    <p class="hero-role">Game Project Manager</p>
+    <div class="hero-contacts">
+      <span class="contact-text">📞 010-7533-0933</span>
+      <span class="contact-text">📧 happyjjinsun@naver.com</span>
+      <a class="btn" href="https://kimjinsun610.github.io/?role=client">개발 포트폴리오</a>
+    </div>
+  </header>
+
+  <hr class="divider">
+
+  <section class="section">
+    <p class="section-eyebrow">About Me</p>
+    <div class="about-body">
+      <p>안녕하세요. 개발을 이해하고 팀의 빈틈을 챙기는 <strong>김진선</strong>입니다.</p>
+      <p>8주 게임 제작 과정에서 <strong>팀장</strong>을 맡아 팀 일정과 협업 도구, 지원금 집행을 담당하면서 클라이언트 개발을 함께 했습니다.</p>
+      <p>직접 개발해 본 경험을 바탕으로 각 직군의 상황을 이해하고, 팀이 정한 일정 안에 결과물을 완성하도록 돕는 PM이 되고자 합니다.</p>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <section class="section">
+    <p class="section-eyebrow">Core Experience</p>
+    <table class="pm-table">
+      <tr><th>일정·진행 관리</th><td>8주 제작 과정 팀장으로 팀 일정 관리, 후속 작업 회의록 5회 작성, 졸업작품 주간 업무일지 작성</td></tr>
+      <tr><th>예산·조직 운영</th><td>국가 지원 사업의 지출 품의부터 결제·증빙·결과 제출까지 담당</td></tr>
+      <tr><th>직군 간 협업</th><td>협업 도구 운영, 저장소·LFS·형상관리 매뉴얼 구성, 아트·기획 브랜치 정리와 머지</td></tr>
+      <tr><th>로컬라이징</th><td>영어 버전 과제 담당: 언어 전환 구조, 번역표, 영문 UI 점검 (영문 데모 준비 중)</td></tr>
+      <tr><th>개발 이해</th><td>C++ 프로젝트(DirectX 12, Unreal Engine 5), Unity 팀 프로젝트(AI 도구 활용)</td></tr>
+    </table>
+  </section>
+
+  <hr class="divider">
+
+  <section class="section">
+    <p class="section-eyebrow">Projects</p>
+    <div class="projects-list">
+
+      <div class="card instruction-card" id="instruction">
+        <div class="card-head">
+          <h2 class="card-title">🔦 Instruction</h2>
+          <span class="badge badge-award">🏆 우수상</span>
+        </div>
+        <p class="card-desc">1인칭 규칙 준수 공포 게임 · Unity 6</p>
+
+        <div class="video-wrap">
+          <iframe src="https://www.youtube.com/embed/4G3LkPagvS8?rel=0" title="Instruction 게임플레이" loading="lazy" allowfullscreen></iframe>
+        </div>
+
+        <div class="card-meta">
+          <div class="meta-row"><span class="meta-k">기간</span><span class="meta-v">2026.08.24 ~ 10.18 (8주)</span></div>
+          <div class="meta-row"><span class="meta-k">인원</span><span class="meta-v">4명 (프로그래머 2, 기획 1, 아트 1)</span></div>
+          <div class="meta-row"><span class="meta-k">역할</span><span class="meta-v">팀장 · 클라이언트 개발</span></div>
+          <div class="meta-row"><span class="meta-k">도구</span><span class="meta-v">Notion, Google Drive, Discord, Figma, GitHub</span></div>
+        </div>
+
+        <div class="pm-case">
+          <h3>① 8주 일정 관리</h3>
+          <table class="pm-table">
+            <tr><th>1주차</th><td>도입: 과제와 도구 이해, 장르·레퍼런스 조사</td></tr>
+            <tr><th>1~2주차</th><td>계획: 역할 분담, 단계 설정, 기획서 초안</td></tr>
+            <tr><th>2~5주차</th><td>실행: 핵심 시스템, 콘텐츠·연출 구현</td></tr>
+            <tr><th>4~6주차</th><td>클라이언트·UI, 아트·사운드 제작</td></tr>
+            <tr><th>6~8주차</th><td>플레이 테스트·디버깅, 기획서와 구현 대조, 문서 정리</td></tr>
+          </table>
+          <ul style="margin-top:12px">
+            <li>매주 목요일 대면 회의로 진행 상황을 공유하고, 필요할 때 온라인 회의로 문제를 논의</li>
+            <li>마감 역산: 10/11 빌드·영상 촬영 → 10/13 영상 확정 → 10/14 제출 → 10/15 발표</li>
+          </ul>
+        </div>
+
+        <div class="pm-case">
+          <h3>② 지원금 결제·영수 처리</h3>
+          <div class="pm-flow">
+            <div class="pm-step"><b>1. 예산 계획</b>수행 계획서에 항목·시기·금액 계획</div>
+            <div class="pm-step"><b>2. 지출 품의</b>집행 전에 품의서를 제출해 승인</div>
+            <div class="pm-step"><b>3. 결제</b>팀 지원비 전용 계좌로 집행</div>
+            <div class="pm-step"><b>4. 증빙 정리</b>거래내역 순서에 맞춰 건별 증빙 연결</div>
+            <div class="pm-step"><b>5. 지출 결과</b>내역서·결과서 제출</div>
+            <div class="pm-step"><b>6. 결과 보고</b>예산 사용 내역을 포함해 마무리</div>
+          </div>
+          <ul style="margin-top:12px">
+            <li>국가 지원 사업이라 증빙이 중요했고, 팀의 모든 결제와 영수 처리를 담당</li>
+            <li>4주 단위 2회 집행 (08.24~09.20, 09.21~10.18): 소프트웨어 구독, 에셋 구매, 교통비 등</li>
+          </ul>
+        </div>
+
+        <div class="pm-case">
+          <h3>③ 협업 환경 구축과 형상관리</h3>
+          <ul>
+            <li>협업 도구 운영: Google Drive·Notion(문서·일정), Discord(실시간 소통), Figma(시안 공유)</li>
+            <li>GitHub 저장소 개설, Git LFS 설정, 형상관리 매뉴얼 작성</li>
+            <li>아트·기획 팀원의 작업을 하나의 Unity 프로젝트에 합치도록 브랜치 정리와 머지 담당</li>
+            <li>팀 규칙: 수요일 저녁 정기 머지, 씬 작업 전 공유 후 확인</li>
+          </ul>
+          <div class="box_highlight">배운 점: 작업 분담과 파일 관리 같은 협업 방식을 초기에 함께 합의해야 충돌과 재작업을 줄일 수 있습니다.</div>
+          <div class="shots">
+            <figure><a href="img/vcs_manual.png" target="_blank" rel="noopener"><img src="img/vcs_manual.png" alt="형상관리 매뉴얼: 신규 팀원 체크리스트" loading="lazy"></a><figcaption>형상관리 매뉴얼: 신규 팀원 체크리스트</figcaption></figure>
+          </div>
+        </div>
+
+        <div class="pm-case">
+          <h3>④ 플레이 의견 → 반영</h3>
+          <div class="pm-flow">
+            <div class="pm-step"><b>6차 회의 · 문제</b>화장실이 멀고 맵 안내가 없으며 교실 구별이 어려움</div>
+            <div class="pm-step"><b>7차 회의 · 결정</b>교실 하나를 막고 도서관 사용, 교실 안내 표시 제작</div>
+            <div class="pm-step"><b>8차 회의 · 후속</b>경비실 지도 추가를 할 일로 등록</div>
+          </div>
+          <table class="pm-table" style="margin-top:12px">
+            <tr><th>방법을 익히기 어려움</th><td>태블릿에 지도를 넣고 1일차 안내 정리</td></tr>
+            <tr><th>점검 뒤 남는 시간이 지루함</th><td>점검 사이에 오는 근무 지시 추가</td></tr>
+            <tr><th>몬스터 조우가 놀랍지 않음</th><td>소리 방식과 대기 시간 수정, 하룻밤 15분 → 10분</td></tr>
+          </table>
+        </div>
+
+        <div class="pm-case">
+          <h3>⑤ 후속 작업 운영 (2026.10.26 ~)</h3>
+          <ul>
+            <li>3인 팀의 주간 회의록 작성: 논의 내용, 담당자별 할 일, 작업 공유</li>
+          </ul>
+          <div class="pm-flow" style="margin-top:12px">
+            <div class="pm-step"><b>11/02 · 문제</b>지시 간격이 짧아 중후반 일차에 지시가 밀림</div>
+            <div class="pm-step"><b>11/02 · 배정</b>하루 길이와 지시 수 조정을 담당</div>
+            <div class="pm-step"><b>11/10 · 공유</b>지시 도착 타이밍과 플레이 시간 조정 보고</div>
+          </div>
+        </div>
+
+        <div class="pm-case">
+          <h3>⑥ 영어 로컬라이징</h3>
+          <ul>
+            <li>10/26 회의에서 영어 버전 제작을 정하고 담당 과제로 진행</li>
+            <li>한국어를 원문으로 두고, 원문이 바뀌면 한국어로 보이도록 해 낡은 번역 노출 방지</li>
+            <li>영문이 길어 겹치는 태블릿·계약서·조작 안내 UI와 영문 지도 대응</li>
+          </ul>
+          <div class="shots">
+            <figure><a href="img/map_ko.png" target="_blank" rel="noopener"><img src="img/map_ko.png" alt="벽 지도 (한국어)" loading="lazy"></a><figcaption>벽 지도 (한국어)</figcaption></figure>
+            <figure><a href="img/map_en.png" target="_blank" rel="noopener"><img src="img/map_en.png" alt="벽 지도 (영어)" loading="lazy"></a><figcaption>벽 지도 (영어)</figcaption></figure>
+          </div>
+        </div>
+      </div>
+
+      <div class="card instruction-card" id="cyberz">
+        <div class="card-head"><h2 class="card-title">🔷 CyberZ</h2></div>
+        <p class="card-desc">DirectX 12 협동 멀티플레이 게임 (졸업작품)</p>
+        <div class="card-meta">
+          <div class="meta-row"><span class="meta-k">기간</span><span class="meta-v">2024.01 ~ 07 (7개월)</span></div>
+          <div class="meta-row"><span class="meta-k">인원</span><span class="meta-v">3명 (클라이언트 2, 서버 1)</span></div>
+        </div>
+        <div class="pm-case">
+          <h3>주간 업무일지와 일정 조정</h3>
+          <ul>
+            <li>3명이 번갈아 쓴 30주 분량(2023.12 ~ 2024.07) 주간 업무일지 중 10주분 작성: 회의 내용, 담당별 수행 내용, 다음 안건과 계획</li>
+            <li>끝내지 못한 맵 구역과 사유를 일지에 남기고 다음 주 보완 계획에 반영</li>
+            <li>작업 시간이 부족해 실시간 로딩 바 대신 로딩 이미지 방식으로 범위 조정</li>
+            <li>다른 플레이어 상태가 반영되지 않는 문제를 서버 담당 팀원과 함께 추적해 해결</li>
+          </ul>
+        </div>
+        <div class="card-links instruction-actions">
+          <a class="btn" href="https://kimjinsun610.github.io/projects/cyberz/">개발 상세</a>
+          <a class="btn" href="https://youtu.be/1F4cTjuyq-g" target="_blank" rel="noopener noreferrer">YouTube</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</div>
+
+<footer class="site-footer">김진선 PM 포트폴리오</footer>
+
+</body>
+</html>
