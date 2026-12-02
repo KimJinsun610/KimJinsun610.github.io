@@ -23,6 +23,9 @@
     .pm-table th, .pm-table td { padding: 12px 14px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--border); word-break: keep-all; }
     .pm-table th { width: 24%; color: var(--text-1); font-weight: 700; }
     .pm-table td { color: var(--text-2); }
+    .pm-result { list-style: none; margin: 14px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+    .pm-result li { padding: 6px 12px; border: 1.5px solid var(--border); border-radius: 999px; font-size: 0.9rem; font-weight: 600; }
+    .pm-result li::before { content: "✓ "; color: var(--accent, #2563eb); }
     .pm-case { margin-top: 28px; padding-top: 24px; border-top: 1px solid var(--border); }
     .pm-case h3 { font-size: 1.08rem; margin-bottom: 10px; }
     .pm-case ul { padding-left: 18px; display: flex; flex-direction: column; gap: 6px; color: var(--text-2); font-size: 0.95rem; line-height: 1.65; word-break: keep-all; }
@@ -72,8 +75,8 @@
       <tr><th>일정·진행 관리</th><td>8주 제작 과정 팀장으로 팀 일정 관리, 후속 작업 회의록 5회 작성, 졸업작품 주간 업무일지 작성</td></tr>
       <tr><th>예산·조직 운영</th><td>국가 지원 사업의 지출 품의부터 결제·증빙·결과 제출까지 담당</td></tr>
       <tr><th>직군 간 협업</th><td>협업 도구 운영, 저장소·LFS·형상관리 매뉴얼 구성, 아트·기획 브랜치 정리와 머지</td></tr>
-      <tr><th>로컬라이징</th><td>영어 버전 과제 담당: 언어 전환 구조, 번역표, 영문 UI 점검 (영문 데모 준비 중)</td></tr>
       <tr><th>개발 이해</th><td>C++ 프로젝트(DirectX 12, Unreal Engine 5), Unity 팀 프로젝트(AI 도구 활용)</td></tr>
+      <tr><th>로컬라이징</th><td>영어 버전 과제 담당: 언어 전환 구조, 번역표, 영문 UI 점검 (영문 데모 준비 중)</td></tr>
     </table>
   </section>
 
@@ -86,9 +89,15 @@
       <div class="card instruction-card" id="instruction">
         <div class="card-head">
           <h2 class="card-title">🔦 Instruction</h2>
-          <span class="badge badge-award">🏆 우수상</span>
+          <span class="badge badge-award">🏆 우수상 (1등)</span>
         </div>
         <p class="card-desc">1인칭 규칙 준수 공포 게임 · Unity 6 · 청년 일경험 프로그램 (NC AI)</p>
+
+        <ul class="pm-result">
+          <li>8주 내 게임 개발 및 제출 완료</li>
+          <li>4인 팀 협업 및 프로젝트 운영</li>
+          <li>우수상(1등) 수상</li>
+        </ul>
 
         <div class="video-wrap">
           <iframe src="https://www.youtube.com/embed/4G3LkPagvS8?rel=0" title="Instruction 게임플레이" loading="lazy" allowfullscreen></iframe>
