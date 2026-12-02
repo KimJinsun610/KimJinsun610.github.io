@@ -16,6 +16,8 @@
     .shots img[src*="followup_meeting"] { object-position: bottom center; }
     .shots figcaption::after { content: ' · 눌러서 전체 보기'; }
     .shots img[src*="map_"] { height: auto; background: #000; }
+    .shots figure.cap-top { display: flex; flex-direction: column; }
+    .shots figure.cap-top figcaption { order: -1; margin: 0 0 8px; }
     .shots figcaption { margin-top: 6px; text-align: center; font-size: 0.82rem; color: var(--text-3); }
     .pm-table { width: 100%; border-collapse: collapse; background: var(--surface); font-size: 0.93rem; line-height: 1.6; }
     .pm-table th, .pm-table td { padding: 12px 14px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--border); word-break: keep-all; }
@@ -86,7 +88,7 @@
           <h2 class="card-title">🔦 Instruction</h2>
           <span class="badge badge-award">🏆 우수상</span>
         </div>
-        <p class="card-desc">1인칭 규칙 준수 공포 게임 · Unity 6</p>
+        <p class="card-desc">1인칭 규칙 준수 공포 게임 · Unity 6 · 청년 일경험 프로그램 (NC AI)</p>
 
         <div class="video-wrap">
           <iframe src="https://www.youtube.com/embed/4G3LkPagvS8?rel=0" title="Instruction 게임플레이" loading="lazy" allowfullscreen></iframe>
@@ -138,9 +140,9 @@
             <li>아트·기획 팀원의 작업을 하나의 Unity 프로젝트에 합치도록 브랜치 정리와 머지 담당</li>
             <li>팀 규칙: 수요일 저녁 정기 머지, 씬 작업 전 공유 후 확인</li>
           </ul>
-          <div class="box_highlight">배운 점: 작업 분담과 파일 관리 같은 협업 방식을 초기에 함께 합의해야 충돌과 재작업을 줄일 수 있습니다.</div>
+          <div class="box_highlight">프로젝트 초기에 작업 분담과 파일 관리 규칙을 팀원들과 합의하고, 이를 지키며 충돌과 재작업을 줄였습니다.</div>
           <div class="shots">
-            <figure><a href="img/vcs_manual.png" target="_blank" rel="noopener"><img src="img/vcs_manual.png" alt="형상관리 매뉴얼: 신규 팀원 체크리스트" loading="lazy"></a><figcaption>형상관리 매뉴얼: 신규 팀원 체크리스트</figcaption></figure>
+            <figure class="cap-top"><a href="img/vcs_manual.png" target="_blank" rel="noopener"><img src="img/vcs_manual.png" alt="형상관리 매뉴얼 신규 팀원 체크리스트" loading="lazy"></a><figcaption>프로젝트를 받는 다른 팀원의 원활한 작업을 위해 가이드를 작성하였습니다</figcaption></figure>
           </div>
         </div>
 
@@ -162,6 +164,7 @@
           <h3>⑤ 후속 작업 운영 (2026.10.26 ~)</h3>
           <ul>
             <li>3인 팀의 주간 회의록 작성: 논의 내용, 담당자별 할 일, 작업 공유</li>
+            <li>플레이 후기 등록 폼(<a href="https://forms.gle/h9HYCZBtQsAyzwQK6" target="_blank" rel="noopener">Google Form</a>) 운영</li>
           </ul>
           <div class="pm-flow" style="margin-top:12px">
             <div class="pm-step"><b>11/02 · 문제</b>지시 간격이 짧아 중후반 일차에 지시가 밀림</div>
