@@ -878,6 +878,8 @@ body {
 .instruction-support { margin-top: 20px; font-size: 0.85rem; line-height: 1.7; color: var(--text-2); }
 .instruction-actions { margin: 20px 0 16px; padding-bottom: 20px; }
 .instruction-program { font-size: 0.8rem; line-height: 1.6; color: var(--text-2); }
+/* 카드 설명 바로 아래(영상 위)에 둘 때: 설명과 붙이고 영상과 띄움 */
+.card-desc + .instruction-program { margin: -12px 0 12px; }
 .instruction-detail .instruction-summary { margin: 12px 0 20px; font-size: 1.05rem; line-height: 1.8; }
 .instruction-media { margin: 24px 0; }
 .instruction-media figcaption { text-align: center; font-size: 0.82rem; color: var(--text-2); }
