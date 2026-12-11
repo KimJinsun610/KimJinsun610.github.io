@@ -16,6 +16,7 @@ permalink: /projects/instruction/
 <div class="card-links">
   <a class="btn" href="https://github.com/KimJinsun610/NCAI_BrokenCompass" target="_blank" rel="noopener noreferrer">GitHub</a>
   <a class="btn" href="https://youtu.be/4G3LkPagvS8" target="_blank" rel="noopener noreferrer">게임플레이 영상</a>
+  <a class="btn" href="https://team-brokencompass.itch.io/instruction" target="_blank" rel="noopener noreferrer">데모 공개 페이지</a>
   <a class="btn" href="#development">담당 범위 · AI 활용 방식</a>
 </div>
 </div>

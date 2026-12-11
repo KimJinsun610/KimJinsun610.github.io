@@ -19,7 +19,7 @@
     client: {
       role:  'Game Client Developer',
       title: '김진선 | Game Client Developer',
-      order: ['instruction', 'project-bbb', 'cyberz']
+      order: ['instruction', 'cyberz', 'project-bbb']
     },
     engine: {
       role:  'Game Engine / Graphics Programmer',
